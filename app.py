@@ -3,6 +3,8 @@ from scraper.google_maps_scraper import GoogleMapsScraper
 import pandas as pd
 from io import StringIO
 
+import utils.transport
+import utils.session
 # Function to run the scraper and return results as CSV string
 def run_scraper(query, max_results, max_pages):
     scraper = GoogleMapsScraper()
